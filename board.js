@@ -1,9 +1,10 @@
-import { trucks } from './shipments.js';
+import { exportedAt, trucks } from './shipments.js';
+import { formatTime, statusLabel } from './format.js';
 
-console.log('Data as of 01:47 (updates nightly at 2 AM)');
+console.log(`Data as of ${formatTime(exportedAt)} (updates nightly at 2 AM)`);
 
 trucks.forEach(truck => {
   console.log(
-    `Truck: ${truck.truck} Dock: ${truck.dock} Status: ${truck.status} UpdatedAt: ${truck.updatedAt}`
+    `${truck.truck.padEnd(10)} ${truck.dock.padEnd(10)} ${statusLabel(truck.status).padEnd(14)} ${formatTime(truck.updatedAt)}`
   );
 });

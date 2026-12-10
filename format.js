@@ -4,9 +4,9 @@ export function formatTime(text) {
 
 export function statusLabel(code) {
   const status = {
-    1: 'In yard',
-    2: 'Loading',
-    3: 'Departed'
+    IN_YARD: 'In yard',
+    LOADING: 'Loading',
+    DEPARTED: 'Departed'
   };
   if (code in status) {
     return status[code];
