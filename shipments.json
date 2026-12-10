@@ -1,0 +1,23 @@
+{
+  "exportedAt": "2026-12-10T01:47",
+  "trucks": [
+    {
+      "truck": "4471",
+      "dock": "DOCK3",
+      "status": "IN_YARD",
+      "updatedAt": "2026-12-10T01:47"
+    },
+    {
+      "truck": "4502",
+      "dock": "DOCK1",
+      "status": "LOADING",
+      "updatedAt": "2026-12-10T01:30"
+    },
+    {
+      "truck": "4518",
+      "dock": "DOCK3",
+      "status": "DEPARTED",
+      "updatedAt": "2026-12-09T23:05"
+    }
+  ]
+}
